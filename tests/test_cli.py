@@ -79,3 +79,19 @@ def test_table_without_lines_suggests_the_text_strategy(tmp_path, capsys):
     page.save()
     code, error = run(pdf, tmp_path, capsys=capsys)
     assert code == 2 and "--strategy text" in error
+
+
+def test_drops_raised_footnote_digits(tmp_path, capsys):
+    pdf = tmp_path / "notes.pdf"
+    page = canvas.Canvas(str(pdf))
+    page.grid([50, 150, 250], [500, 520, 540])
+    page.setFont("Helvetica", 10)
+    page.drawString(55, 526, "name")
+    page.drawString(155, 526, "amount")
+    page.drawString(55, 506, "rent")
+    page.drawString(155, 506, "1200")
+    page.setFont("Helvetica", 6)
+    page.drawString(178, 511, "2")
+    page.save()
+    code, _ = run(pdf, tmp_path, capsys=capsys)
+    assert code == 0 and read_csv(tmp_path / "notes.csv")[1] == ["rent", "1200"]

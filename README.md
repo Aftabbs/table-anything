@@ -20,7 +20,7 @@ Everything runs on your machine.
 report: fares.report.md
 ```
 
-The report says what is wrong with each row, on which page, and shows the source row:
+The report says what is wrong with each row, on which page, and shows the source row (pictures for the first 50 flagged rows of a table):
 
 ```
 ### Row 18 (page 1, CSV line 19)
@@ -64,14 +64,12 @@ the table was probably misread, not a flag on every row.
 A flag means "look at this", not "this is wrong". No flags means the row passed these checks,
 not that it is proven correct.
 
-## Use it from Claude Code or Codex
+## Use it from Claude Code
 
 [SKILL.md](SKILL.md) tells the agent to check every flagged row against its picture and to
 report what it could not verify. Copy it into your skills folder:
 
     git clone https://github.com/Aftabbs/table-anything ~/.claude/skills/table-anything
-
-For Codex, use `~/.codex/skills/table-anything`.
 
 ## Samples
 
