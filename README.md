@@ -74,13 +74,13 @@ report what it could not verify. Copy it into your skills folder:
 ## Samples
 
 The [samples](samples) are made up and their errors are planted, so you can see each check fire.
-These numbers come from `python scripts/measure.py` on a Windows laptop:
+These numbers come from `python scripts/measure.py` on a Windows laptop (times vary a little between runs):
 
 | Sample | Pages | Rows | Rows flagged | Time |
 |---|---|---|---|---|
-| budget.pdf | 1 | 9 | 1 | 0.5 s |
-| fares.pdf | 4 | 120 | 4 | 0.7 s |
-| stock.pdf | 1 | 15 | 3 | 0.2 s |
+| budget.pdf | 1 | 9 | 1 | 0.8 s |
+| fares.pdf | 4 | 120 | 4 | 1.0 s |
+| stock.pdf | 1 | 15 | 3 | 0.3 s |
 
 ## Limits
 
