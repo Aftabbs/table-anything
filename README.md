@@ -6,6 +6,10 @@ Turn a PDF table into a CSV, and get a list of the rows you should not trust.
 
 ## Install
 
+    pipx install table-anything
+
+Or straight from the repo:
+
     pipx install git+https://github.com/Aftabbs/table-anything
 
 Python 3.10 or newer. One runtime dependency, [pdfplumber](https://github.com/jsvine/pdfplumber).
